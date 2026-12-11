@@ -5,35 +5,40 @@
       "description": "Slow blue brushstrokes in the dark",
       "url": "https://github.com/siddharth1712/motionwall-media/releases/download/samples-v1/Flow.mp4",
       "bytes": 45323676,
-      "sha256": "dad7ce538700a63b4641b0420990e2c3278688f16b60d0c6193e05aa777f2554"
+      "sha256": "dad7ce538700a63b4641b0420990e2c3278688f16b60d0c6193e05aa777f2554",
+      "preview": "https://cdn.jsdelivr.net/gh/siddharth1712/motionwall-media@v3/previews/Flow.jpg"
     },
     {
       "name": "Neon City",
       "description": "A glowing city of neon towers at night",
       "url": "https://github.com/siddharth1712/motionwall-media/releases/download/samples-v1/Neon-City.mp4",
       "bytes": 60577279,
-      "sha256": "4450266fd563ef2b2e17b035f7ef898791dcd72bbce72ef97e63cb1eda92d020"
+      "sha256": "4450266fd563ef2b2e17b035f7ef898791dcd72bbce72ef97e63cb1eda92d020",
+      "preview": "https://cdn.jsdelivr.net/gh/siddharth1712/motionwall-media@v3/previews/Neon-City.jpg"
     },
     {
       "name": "Night Room",
       "description": "A quiet room of old computers at night",
       "url": "https://github.com/siddharth1712/motionwall-media/releases/download/samples-v1/Night-Room.mp4",
       "bytes": 1984315,
-      "sha256": "13b02580cb9acca2f28f1e0811b1cf1803a741d932ddcbaf78f5de58fa799abe"
+      "sha256": "13b02580cb9acca2f28f1e0811b1cf1803a741d932ddcbaf78f5de58fa799abe",
+      "preview": "https://cdn.jsdelivr.net/gh/siddharth1712/motionwall-media@v3/previews/Night-Room.jpg"
     },
     {
       "name": "Rain",
       "description": "Rain on a corner shop in a forest",
       "url": "https://github.com/siddharth1712/motionwall-media/releases/download/samples-v1/Rain.mp4",
       "bytes": 13473740,
-      "sha256": "f949737a78a3f6a93e70ff79b0884e8a3dac940eed7dcab16400931a9bf6e001"
+      "sha256": "f949737a78a3f6a93e70ff79b0884e8a3dac940eed7dcab16400931a9bf6e001",
+      "preview": "https://cdn.jsdelivr.net/gh/siddharth1712/motionwall-media@v3/previews/Rain.jpg"
     },
     {
       "name": "Water",
       "description": "Calm water",
       "url": "https://github.com/siddharth1712/motionwall-media/releases/download/samples-v1/Water.mp4",
       "bytes": 56876999,
-      "sha256": "d9f50338cec108b6690ae452c37f03161d52fb39e8420ebb9b7265e5fa7349b5"
+      "sha256": "d9f50338cec108b6690ae452c37f03161d52fb39e8420ebb9b7265e5fa7349b5",
+      "preview": "https://cdn.jsdelivr.net/gh/siddharth1712/motionwall-media@v3/previews/Water.jpg"
     }
   ]
 }
