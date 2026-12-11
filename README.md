@@ -1,8 +1,8 @@
 # MotionWall website media
 
 Sample wallpaper videos and pictures for the [MotionWall](https://github.com/siddharth1712/MotionWall)
-website, served through jsDelivr so they load quickly everywhere: `flow`, `neon-city` and `rain`
-for the samples, `black-hole` for the Lock Screen band, and `widgets.jpg`. `previews/` holds the
+website, served through jsDelivr so they load quickly everywhere: `flow` for the top of the page,
+`neon-city`, `water` and `rain` for the samples, `black-hole` for the Lock Screen band, and `widgets.jpg`. `previews/` holds the
 pictures the app shows for its samples.
 
 ## Sample videos in the app
