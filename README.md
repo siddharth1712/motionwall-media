@@ -16,7 +16,8 @@ Git LFS before cloning (`git lfs install`), or the files arrive as small pointer
 | `water-1080p-hevc.mp4` | An earlier sample, taken off the site |
 
 The files in the top folder are the website's smaller copies (`neon-city.mp4` is the first 30 seconds
-of the Neon City sample). They are ordinary Git files, not
+of the Neon City sample; `black-hole.mp4`, the first 30 seconds of a 4K black hole clip, plays in
+the Lock Screen band). They are ordinary Git files, not
 LFS, because jsDelivr can't serve LFS files.
 
 ## Sample videos in the app
