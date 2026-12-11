@@ -1,0 +1,25 @@
+{
+  "samples": [
+    {
+      "name": "Flow",
+      "description": "Slow blue brushstrokes in the dark",
+      "url": "https://github.com/siddharth1712/motionwall-media/releases/download/samples-v1/Flow.mp4",
+      "bytes": 45323676,
+      "sha256": "dad7ce538700a63b4641b0420990e2c3278688f16b60d0c6193e05aa777f2554"
+    },
+    {
+      "name": "Rain",
+      "description": "Rain on a corner shop in a forest",
+      "url": "https://github.com/siddharth1712/motionwall-media/releases/download/samples-v1/Rain.mp4",
+      "bytes": 13473740,
+      "sha256": "f949737a78a3f6a93e70ff79b0884e8a3dac940eed7dcab16400931a9bf6e001"
+    },
+    {
+      "name": "Water",
+      "description": "Calm water",
+      "url": "https://github.com/siddharth1712/motionwall-media/releases/download/samples-v1/Water.mp4",
+      "bytes": 56876999,
+      "sha256": "d9f50338cec108b6690ae452c37f03161d52fb39e8420ebb9b7265e5fa7349b5"
+    }
+  ]
+}

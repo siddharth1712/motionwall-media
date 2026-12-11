@@ -19,3 +19,10 @@ Git LFS before cloning (`git lfs install`), or the files arrive as small pointer
 
 The files in the top folder are the website's smaller copies. They are ordinary Git files, not
 LFS, because jsDelivr can't serve LFS files.
+
+## Sample videos in the app
+
+MotionWall's **Sample Videos** menu reads `samples.json` from this repo's `main` branch. Each
+entry points at a file on the [`samples-v1` release](https://github.com/siddharth1712/motionwall-media/releases/tag/samples-v1)
+and gives its exact size and SHA-256, which the app checks after downloading. To add a sample,
+upload the video to a release, add an entry here, and push. No app update is needed.
