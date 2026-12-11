@@ -8,6 +8,20 @@
       "sha256": "dad7ce538700a63b4641b0420990e2c3278688f16b60d0c6193e05aa777f2554"
     },
     {
+      "name": "Neon City",
+      "description": "A glowing city of neon towers at night",
+      "url": "https://github.com/siddharth1712/motionwall-media/releases/download/samples-v1/Neon-City.mp4",
+      "bytes": 60577279,
+      "sha256": "4450266fd563ef2b2e17b035f7ef898791dcd72bbce72ef97e63cb1eda92d020"
+    },
+    {
+      "name": "Night Room",
+      "description": "A quiet room of old computers at night",
+      "url": "https://github.com/siddharth1712/motionwall-media/releases/download/samples-v1/Night-Room.mp4",
+      "bytes": 1984315,
+      "sha256": "13b02580cb9acca2f28f1e0811b1cf1803a741d932ddcbaf78f5de58fa799abe"
+    },
+    {
       "name": "Rain",
       "description": "Rain on a corner shop in a forest",
       "url": "https://github.com/siddharth1712/motionwall-media/releases/download/samples-v1/Rain.mp4",
